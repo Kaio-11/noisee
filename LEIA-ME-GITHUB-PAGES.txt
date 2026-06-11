@@ -1,0 +1,26 @@
+SITE PRONTO PARA GITHUB PAGES
+
+Como publicar:
+
+1. Extraia este ZIP.
+2. Abra a pasta extraída.
+3. Envie TODO o conteúdo para o repositório.
+4. O index.html precisa ficar na raiz do repositório.
+5. A pasta assets precisa ficar ao lado do index.html.
+6. Não envie apenas o index.html, porque as fotos estão em assets/fotos.
+
+Estrutura correta no GitHub:
+
+index.html
+assets/fotos/foto-01.jpg
+assets/fotos/foto-02.jpg
+assets/fotos/foto-03.jpg
+assets/fotos/foto-04.jpg
+assets/fotos/foto-05.jpg
+assets/fotos/foto-06.jpg
+assets/fotos/foto-07.jpg
+assets/fotos/foto-08.jpg
+assets/fotos/foto-09.jpg
+assets/fotos/foto-10.jpg
+
+E os arquivos .mp3 precisam ficar na raiz, do lado do index.html.

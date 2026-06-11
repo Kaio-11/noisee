@@ -1,0 +1,11 @@
+VERSÃO COM FOTOS EMBUTIDAS
+
+Nesta versão, as fotos já estão dentro do próprio index.html.
+Isso evita erro de caminho no GitHub Pages.
+
+Para publicar:
+1. Envie o index.html para a raiz do repositório.
+2. Envie também os arquivos .mp3 se quiser manter as músicas.
+3. A pasta assets pode ir junto, mas as fotos não dependem mais dela.
+
+Se as músicas não tocarem no GitHub, confirme se os arquivos .mp3 estão na raiz, do lado do index.html.
